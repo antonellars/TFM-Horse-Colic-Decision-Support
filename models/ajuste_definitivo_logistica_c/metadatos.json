@@ -1,0 +1,330 @@
+{
+  "familia": "Regresión logística L2",
+  "escenario": "C",
+  "estrategia": "E3",
+  "umbral": 0.5643439782946691,
+  "regla_clasificacion": "1 si P(clase 1) >= umbral; 0 en otro caso",
+  "objetivo": "surgical_lesion",
+  "significado_clases": {
+    "0": "Sin lesión quirúrgica",
+    "1": "Con lesión quirúrgica"
+  },
+  "candidatos": [
+    "rectal_temperature",
+    "pulse",
+    "respiratory_rate",
+    "temperature_extremities",
+    "peripheral_pulse",
+    "mucous_membranes",
+    "capillary_refill_time",
+    "pain",
+    "peristalsis",
+    "abdominal_distension",
+    "nasogastric_tube",
+    "nasogastric_reflux",
+    "nasogastric_reflux_ph",
+    "rectal_exam_feces",
+    "packed_cell_volume",
+    "abdominocentesis_appearance",
+    "abdomcentesis_total_protein"
+  ],
+  "entrada_ordenada": [
+    "rectal_temperature",
+    "pulse",
+    "respiratory_rate",
+    "temperature_extremities",
+    "peripheral_pulse",
+    "mucous_membranes",
+    "capillary_refill_time",
+    "pain",
+    "peristalsis",
+    "abdominal_distension",
+    "nasogastric_tube",
+    "nasogastric_reflux",
+    "nasogastric_reflux_ph",
+    "rectal_exam_feces",
+    "packed_cell_volume",
+    "abdominocentesis_appearance",
+    "abdomcentesis_total_protein"
+  ],
+  "retenidos": [
+    "rectal_temperature",
+    "pulse",
+    "respiratory_rate",
+    "temperature_extremities",
+    "peripheral_pulse",
+    "mucous_membranes",
+    "capillary_refill_time",
+    "pain",
+    "peristalsis",
+    "abdominal_distension",
+    "nasogastric_tube",
+    "nasogastric_reflux",
+    "rectal_exam_feces",
+    "packed_cell_volume"
+  ],
+  "proporcion_ausente_tras_consistencia": {
+    "rectal_temperature": 0.20202020202020202,
+    "pulse": 0.08080808080808081,
+    "respiratory_rate": 0.19528619528619529,
+    "temperature_extremities": 0.18855218855218855,
+    "peripheral_pulse": 0.23232323232323232,
+    "mucous_membranes": 0.15824915824915825,
+    "capillary_refill_time": 0.11447811447811448,
+    "pain": 0.18518518518518517,
+    "peristalsis": 0.14814814814814814,
+    "abdominal_distension": 0.18855218855218855,
+    "nasogastric_tube": 0.3501683501683502,
+    "nasogastric_reflux": 0.35353535353535354,
+    "nasogastric_reflux_ph": 0.8316498316498316,
+    "rectal_exam_feces": 0.3400673400673401,
+    "packed_cell_volume": 0.09764309764309764,
+    "abdominocentesis_appearance": 0.5521885521885522,
+    "abdomcentesis_total_protein": 0.6565656565656566
+  },
+  "umbral_maximo_ausencias": 0.5,
+  "consistencia": {
+    "escenario_proteina": "original"
+  },
+  "columnas_transformadas_ordenadas": [
+    "numericas__rectal_temperature",
+    "numericas__pulse",
+    "numericas__respiratory_rate",
+    "numericas__packed_cell_volume",
+    "categoricas__temperature_extremities_1.0",
+    "categoricas__temperature_extremities_2.0",
+    "categoricas__temperature_extremities_3.0",
+    "categoricas__temperature_extremities_4.0",
+    "categoricas__peripheral_pulse_1.0",
+    "categoricas__peripheral_pulse_2.0",
+    "categoricas__peripheral_pulse_3.0",
+    "categoricas__peripheral_pulse_4.0",
+    "categoricas__mucous_membranes_1.0",
+    "categoricas__mucous_membranes_2.0",
+    "categoricas__mucous_membranes_3.0",
+    "categoricas__mucous_membranes_4.0",
+    "categoricas__mucous_membranes_5.0",
+    "categoricas__mucous_membranes_6.0",
+    "categoricas__capillary_refill_time_1.0",
+    "categoricas__capillary_refill_time_2.0",
+    "categoricas__pain_1.0",
+    "categoricas__pain_2.0",
+    "categoricas__pain_3.0",
+    "categoricas__pain_4.0",
+    "categoricas__pain_5.0",
+    "categoricas__peristalsis_1.0",
+    "categoricas__peristalsis_2.0",
+    "categoricas__peristalsis_3.0",
+    "categoricas__peristalsis_4.0",
+    "categoricas__abdominal_distension_1.0",
+    "categoricas__abdominal_distension_2.0",
+    "categoricas__abdominal_distension_3.0",
+    "categoricas__abdominal_distension_4.0",
+    "categoricas__nasogastric_tube_1.0",
+    "categoricas__nasogastric_tube_2.0",
+    "categoricas__nasogastric_tube_3.0",
+    "categoricas__nasogastric_reflux_1.0",
+    "categoricas__nasogastric_reflux_2.0",
+    "categoricas__nasogastric_reflux_3.0",
+    "categoricas__rectal_exam_feces_1.0",
+    "categoricas__rectal_exam_feces_2.0",
+    "categoricas__rectal_exam_feces_3.0",
+    "categoricas__rectal_exam_feces_4.0"
+  ],
+  "categorias_one_hot": {
+    "temperature_extremities": [
+      1.0,
+      2.0,
+      3.0,
+      4.0
+    ],
+    "peripheral_pulse": [
+      1.0,
+      2.0,
+      3.0,
+      4.0
+    ],
+    "mucous_membranes": [
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0,
+      6.0
+    ],
+    "capillary_refill_time": [
+      1.0,
+      2.0
+    ],
+    "pain": [
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0
+    ],
+    "peristalsis": [
+      1.0,
+      2.0,
+      3.0,
+      4.0
+    ],
+    "abdominal_distension": [
+      1.0,
+      2.0,
+      3.0,
+      4.0
+    ],
+    "nasogastric_tube": [
+      1.0,
+      2.0,
+      3.0
+    ],
+    "nasogastric_reflux": [
+      1.0,
+      2.0,
+      3.0
+    ],
+    "rectal_exam_feces": [
+      1.0,
+      2.0,
+      3.0,
+      4.0
+    ]
+  },
+  "configuracion_one_hot": {
+    "categories": "auto",
+    "drop": null,
+    "dtype": "float64",
+    "feature_name_combiner": "concat",
+    "handle_unknown": "ignore",
+    "max_categories": null,
+    "min_frequency": null,
+    "sparse_output": true
+  },
+  "imputacion": {
+    "numericas": {
+      "estrategia": "median",
+      "valores": {
+        "rectal_temperature": 38.2,
+        "pulse": 64.0,
+        "respiratory_rate": 24.0,
+        "packed_cell_volume": 45.0
+      }
+    },
+    "categoricas": {
+      "estrategia": "most_frequent",
+      "valores": {
+        "temperature_extremities": 3.0,
+        "peripheral_pulse": 1.0,
+        "mucous_membranes": 1.0,
+        "capillary_refill_time": 1.0,
+        "pain": 3.0,
+        "peristalsis": 3.0,
+        "abdominal_distension": 1.0,
+        "nasogastric_tube": 2.0,
+        "nasogastric_reflux": 1.0,
+        "rectal_exam_feces": 4.0
+      }
+    },
+    "conservar_columnas_vacias": true
+  },
+  "escalado": {
+    "rectal_temperature": {
+      "media": 38.176094276094275,
+      "escala": 0.6559755614654894,
+      "varianza": 0.4303039372399641
+    },
+    "pulse": {
+      "media": 71.11111111111111,
+      "escala": 27.580511670706134,
+      "varianza": 760.6846240179573
+    },
+    "respiratory_rate": {
+      "media": 29.154882154882156,
+      "escala": 16.089906849549813,
+      "varianza": 258.88510242718996
+    },
+    "packed_cell_volume": {
+      "media": 46.205387205387204,
+      "escala": 9.926662287832267,
+      "varianza": 98.53862417667132
+    }
+  },
+  "configuracion_escalado": {
+    "copy": true,
+    "with_mean": true,
+    "with_std": true
+  },
+  "hiperparametros": {
+    "C": 0.1,
+    "class_weight": null,
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": null,
+    "max_iter": 2000,
+    "multi_class": "deprecated",
+    "n_jobs": 1,
+    "penalty": "l2",
+    "random_state": 42,
+    "solver": "lbfgs",
+    "tol": 0.0001,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "orden_clases": [
+    0,
+    1
+  ],
+  "n_entrenamiento": 297,
+  "semilla": 42,
+  "excluidos_escenario": {
+    "abdomen": "Exclusión aprobada del escenario C",
+    "age": "Exclusión aprobada del escenario C",
+    "total_protein": "Exclusión aprobada del escenario C"
+  },
+  "excluidos_e3": {
+    "nasogastric_reflux_ph": {
+      "motivo": "Más del 50 % de ausencias tras consistencia",
+      "proporcion_ausente": 0.8316498316498316
+    },
+    "abdominocentesis_appearance": {
+      "motivo": "Más del 50 % de ausencias tras consistencia",
+      "proporcion_ausente": 0.5521885521885522
+    },
+    "abdomcentesis_total_protein": {
+      "motivo": "Más del 50 % de ausencias tras consistencia",
+      "proporcion_ausente": 0.6565656565656566
+    }
+  },
+  "retenidos_coinciden_con_validacion": true,
+  "dependencias": {
+    "python": "3.12.7",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "pandas": "2.2.2",
+    "scikit-learn": "1.5.1",
+    "joblib": "1.4.2",
+    "threadpoolctl": "3.5.0",
+    "psutil": "5.9.0"
+  },
+  "seleccion": {
+    "validacion": "StratifiedGroupKFold, 3 particiones, shuffle=True, semilla 42",
+    "grupo": "hospital_number",
+    "ausencias": "E1, E2 y E3 con C = 1 por ROC-AUC media",
+    "regularizacion": "C = 0,1; 1 y 10 con E3 por ROC-AUC media",
+    "umbral": "Máxima sensibilidad con especificidad ≥ 0,60. Desempates por mayor especificidad y mayor umbral."
+  },
+  "entrada": {
+    "formato": "DataFrame con las 17 columnas candidatas en el orden indicado",
+    "ausencias": "np.nan; las columnas deben estar presentes incluso si falta su valor",
+    "numéricas": "Valores numéricos en la escala original del escenario C",
+    "categóricas": "Códigos numéricos UCI; OneHotEncoder ignora códigos no vistos",
+    "capillary_refill_time": "El código 3 se trata como ausente dentro del pipeline",
+    "identificadores": "registro y hospital_number se mantienen fuera de la entrada",
+    "salida": "Usar predict_proba en la columna de clase 1 y aplicar el umbral de metadatos"
+  },
+  "artefacto": "pipeline.joblib",
+  "sha256": "bdf0049526fddc5790ef8b29e56f431229dff43c945031c7c6a0a57965928716"
+}

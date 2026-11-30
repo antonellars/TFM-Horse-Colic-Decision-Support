@@ -1,0 +1,2 @@
+n,positivos,negativos,roc_auc,average_precision,brier,brier_constante,prevalencia_desarrollo,prevalencia_prueba
+68,41,27,0.7226738934056007,0.7991011607198615,0.2095944715963643,0.2405201750121536,0.6363636363636364,0.6029411764705882

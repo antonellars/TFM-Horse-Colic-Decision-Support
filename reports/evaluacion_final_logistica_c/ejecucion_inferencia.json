@@ -1,0 +1,44 @@
+{
+  "estado": "fallo",
+  "fase": "predicciones_guardadas",
+  "sha256": "bdf0049526fddc5790ef8b29e56f431229dff43c945031c7c6a0a57965928716",
+  "n_predicciones": 68,
+  "grupos_solapados": 0,
+  "error": "AssertionError: Attributes of DataFrame.iloc[:, 3] (column name=\"clase_definitivo\") are different\n\nAttribute \"dtype\" are different\n[left]:  int32\n[right]: int64",
+  "segundos_total": 0.09744700000010198,
+  "segundos_por_fase": {
+    "verificacion_previa": 0.00998089999984586,
+    "lectura_prediccion_y_exportacion": 0.016657199999826844
+  },
+  "pico_residente_mib": 144.65625,
+  "residente_mib": 144.65625,
+  "bibliotecas": [
+    {
+      "user_api": "blas",
+      "internal_api": "mkl",
+      "num_threads": 1,
+      "prefix": "mkl_rt",
+      "filepath": "C:\\Users\\anton\\anaconda3\\Library\\bin\\mkl_rt.2.dll",
+      "version": "2023.1-Product",
+      "threading_layer": "intel"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "vcomp",
+      "filepath": "C:\\Users\\anton\\anaconda3\\vcomp140.dll",
+      "version": null
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libiomp",
+      "filepath": "C:\\Users\\anton\\anaconda3\\Library\\bin\\libiomp5md.dll",
+      "version": null
+    }
+  ],
+  "n_ajustes": 0,
+  "advertencias": []
+}

@@ -1,0 +1,49 @@
+externa,variable,contraste,escala,unidad,estado,or_estimado,or_por_unidad,categoría,referencia
+5,rectal_temperature,1 DE después de imputación,0.6634777082186072,°C,estimada,0.8408476825542592,0.7700753752657983,,
+5,pulse,1 DE después de imputación,27.17227020698488,latidos/min,estimada,1.112481075762973,1.0039305538628038,,
+5,respiratory_rate,1 DE después de imputación,15.834412551784444,,estimada,1.3220518512164368,,,
+5,nasogastric_reflux_ph,1 DE después de imputación,0.8295285053173886,unidad de pH,estimada,1.0355895851572392,1.0430588281190327,,
+5,packed_cell_volume,1 DE después de imputación,9.924996778233663,,estimada,1.0597205551659707,,,
+5,abdomcentesis_total_protein,1 DE después de imputación,1.296435295053437,,estimada,1.04957798427274,,,
+5,temperature_extremities,categoría frente a referencia,,,referencia,1.0,,1.0,1.0
+5,temperature_extremities,categoría frente a referencia,,,estimada,0.7479084038074786,,2.0,1.0
+5,temperature_extremities,categoría frente a referencia,,,estimada,1.107054578188728,,3.0,1.0
+5,temperature_extremities,categoría frente a referencia,,,estimada,0.9071253272736339,,4.0,1.0
+5,peripheral_pulse,categoría frente a referencia,,,referencia,1.0,,1.0,1.0
+5,peripheral_pulse,categoría frente a referencia,,,estimada,1.0761677974944048,,2.0,1.0
+5,peripheral_pulse,categoría frente a referencia,,,estimada,1.300650475075883,,3.0,1.0
+5,peripheral_pulse,categoría frente a referencia,,,estimada,1.2829138249851701,,4.0,1.0
+5,mucous_membranes,categoría frente a referencia,,,referencia,1.0,,1.0,1.0
+5,mucous_membranes,categoría frente a referencia,,,estimada,1.0813078180899744,,2.0,1.0
+5,mucous_membranes,categoría frente a referencia,,,estimada,1.159117720145273,,3.0,1.0
+5,mucous_membranes,categoría frente a referencia,,,estimada,1.187880034244486,,4.0,1.0
+5,mucous_membranes,categoría frente a referencia,,,estimada,1.0656877208725106,,5.0,1.0
+5,mucous_membranes,categoría frente a referencia,,,estimada,1.0156319443104467,,6.0,1.0
+5,capillary_refill_time,categoría frente a referencia,,,referencia,1.0,,1.0,1.0
+5,capillary_refill_time,categoría frente a referencia,,,estimada,0.9801774621439454,,2.0,1.0
+5,pain,categoría frente a referencia,,,referencia,1.0,,1.0,1.0
+5,pain,categoría frente a referencia,,,estimada,1.5227610541497063,,2.0,1.0
+5,pain,categoría frente a referencia,,,estimada,1.7495655307672786,,3.0,1.0
+5,pain,categoría frente a referencia,,,estimada,1.793277457774774,,4.0,1.0
+5,pain,categoría frente a referencia,,,estimada,2.0612995386737363,,5.0,1.0
+5,peristalsis,categoría frente a referencia,,,estimada,0.8541684810492921,,1.0,2.0
+5,peristalsis,categoría frente a referencia,,,referencia,1.0,,2.0,2.0
+5,peristalsis,categoría frente a referencia,,,estimada,1.2309261394460547,,3.0,2.0
+5,peristalsis,categoría frente a referencia,,,estimada,1.6144705283894405,,4.0,2.0
+5,abdominal_distension,categoría frente a referencia,,,referencia,1.0,,1.0,1.0
+5,abdominal_distension,categoría frente a referencia,,,estimada,1.050742163152969,,2.0,1.0
+5,abdominal_distension,categoría frente a referencia,,,estimada,1.8149780137379852,,3.0,1.0
+5,abdominal_distension,categoría frente a referencia,,,estimada,1.911903629520035,,4.0,1.0
+5,nasogastric_tube,categoría frente a referencia,,,referencia,1.0,,1.0,1.0
+5,nasogastric_tube,categoría frente a referencia,,,estimada,1.2030041596142713,,2.0,1.0
+5,nasogastric_tube,categoría frente a referencia,,,estimada,0.9005375691194473,,3.0,1.0
+5,nasogastric_reflux,categoría frente a referencia,,,referencia,1.0,,1.0,1.0
+5,nasogastric_reflux,categoría frente a referencia,,,estimada,1.330555717299143,,2.0,1.0
+5,nasogastric_reflux,categoría frente a referencia,,,estimada,1.386829310856571,,3.0,1.0
+5,rectal_exam_feces,categoría frente a referencia,,,referencia,1.0,,1.0,1.0
+5,rectal_exam_feces,categoría frente a referencia,,,estimada,0.9647109185822657,,2.0,1.0
+5,rectal_exam_feces,categoría frente a referencia,,,estimada,1.2259499915160907,,3.0,1.0
+5,rectal_exam_feces,categoría frente a referencia,,,estimada,1.2424502274510587,,4.0,1.0
+5,abdominocentesis_appearance,categoría frente a referencia,,,referencia,1.0,,1.0,1.0
+5,abdominocentesis_appearance,categoría frente a referencia,,,estimada,1.3170032121156219,,2.0,1.0
+5,abdominocentesis_appearance,categoría frente a referencia,,,estimada,2.010175028980306,,3.0,1.0

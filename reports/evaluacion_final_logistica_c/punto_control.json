@@ -1,0 +1,10 @@
+{
+  "estado": "completo",
+  "fase": "metricas_guardadas",
+  "sha256": "bdf0049526fddc5790ef8b29e56f431229dff43c945031c7c6a0a57965928716",
+  "n_predicciones": 68,
+  "grupos_solapados": 0,
+  "sha256_final": "bdf0049526fddc5790ef8b29e56f431229dff43c945031c7c6a0a57965928716",
+  "n_ejecuciones_inferencia": 1,
+  "consolidacion_desde_csv": true
+}

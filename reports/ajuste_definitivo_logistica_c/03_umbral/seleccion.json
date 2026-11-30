@@ -1,0 +1,11 @@
+{
+  "umbral": 0.5643439782946691,
+  "umbral_convencional": 0.5,
+  "estrategia": "E3",
+  "C": 0.1,
+  "n_desarrollo": 297,
+  "especificidad_minima": 0.6,
+  "n_candidatos": 286,
+  "justificacion": "Máxima sensibilidad con especificidad ≥ 0,60. Desempates por mayor especificidad y mayor umbral.",
+  "alcance": "Selección interna en desarrollo. La especificidad mínima es un criterio experimental sin validación clínica. Las métricas se obtuvieron con las mismas predicciones utilizadas para seleccionar el umbral."
+}

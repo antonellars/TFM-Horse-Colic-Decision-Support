@@ -1,0 +1,3 @@
+predictor,probabilidad_constante,brier
+logistica,,0.2095944715963643
+constante_desarrollo,0.6363636363636364,0.2405201750121536

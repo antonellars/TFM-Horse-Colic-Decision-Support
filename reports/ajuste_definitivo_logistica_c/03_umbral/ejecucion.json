@@ -1,0 +1,36 @@
+{
+  "estado": "completo",
+  "umbral": 0.5643439782946691,
+  "segundos": 0.14440939999985858,
+  "pico_residente_mib": 144.41796875,
+  "residente_mib": 144.41796875,
+  "bibliotecas": [
+    {
+      "user_api": "blas",
+      "internal_api": "mkl",
+      "num_threads": 1,
+      "prefix": "mkl_rt",
+      "filepath": "C:\\Users\\anton\\anaconda3\\Library\\bin\\mkl_rt.2.dll",
+      "version": "2023.1-Product",
+      "threading_layer": "intel"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "vcomp",
+      "filepath": "C:\\Users\\anton\\anaconda3\\vcomp140.dll",
+      "version": null
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "libiomp",
+      "filepath": "C:\\Users\\anton\\anaconda3\\Library\\bin\\libiomp5md.dll",
+      "version": null
+    }
+  ],
+  "n_ajustes": 0,
+  "advertencias": []
+}

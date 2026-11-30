@@ -1,0 +1,15 @@
+{
+  "externa": 2,
+  "estado": "completo",
+  "estrategia": "E3",
+  "n": 60,
+  "excluidas": [
+    "abdomcentesis_total_protein",
+    "abdominocentesis_appearance",
+    "nasogastric_reflux_ph"
+  ],
+  "diferencia_maxima": 0.0,
+  "segundos": 0.8900174999871524,
+  "pico_residente_mib": 145.26171875,
+  "residente_mib": 145.26171875
+}

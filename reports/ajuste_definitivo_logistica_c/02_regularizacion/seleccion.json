@@ -1,0 +1,30 @@
+{
+  "C_seleccionado": 0.1,
+  "estrategia": "E3",
+  "justificacion": "Mayor ROC-AUC media en las tres particiones agrupadas de desarrollo.",
+  "desempate_exacto": [
+    1,
+    0.1,
+    10
+  ],
+  "resultados": [
+    {
+      "C": 1.0,
+      "roc_auc_media": 0.7294624312881921,
+      "roc_auc_de": 0.005066926569261268,
+      "brier_medio": 0.19848124114302557
+    },
+    {
+      "C": 0.1,
+      "roc_auc_media": 0.746945911994893,
+      "roc_auc_de": 0.02229708390107712,
+      "brier_medio": 0.19148213863674846
+    },
+    {
+      "C": 10.0,
+      "roc_auc_media": 0.7245117872470597,
+      "roc_auc_de": 0.010925638327347262,
+      "brier_medio": 0.20756128583044897
+    }
+  ]
+}

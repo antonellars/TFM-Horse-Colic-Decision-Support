@@ -1,0 +1,592 @@
+{
+  "estrategia": "E3",
+  "particion": 2,
+  "n_ajuste": 196,
+  "n_validacion": 101,
+  "estado": "completo",
+  "metricas": {
+    "sensibilidad": 0.7761194029850746,
+    "especificidad": 0.5294117647058824,
+    "vpp": 0.7647058823529411,
+    "f1": 0.7703703703703704,
+    "roc_auc": 0.7216856892010536,
+    "average_precision": 0.8137712967517646,
+    "balanced_accuracy": 0.6527655838454784,
+    "brier": 0.1949939077987616,
+    "accuracy": 0.693069306930693
+  },
+  "retenidos": [
+    "rectal_temperature",
+    "pulse",
+    "respiratory_rate",
+    "temperature_extremities",
+    "peripheral_pulse",
+    "mucous_membranes",
+    "capillary_refill_time",
+    "pain",
+    "peristalsis",
+    "abdominal_distension",
+    "nasogastric_tube",
+    "nasogastric_reflux",
+    "rectal_exam_feces",
+    "packed_cell_volume"
+  ],
+  "columnas_transformadas": [
+    "numericas__rectal_temperature",
+    "numericas__pulse",
+    "numericas__respiratory_rate",
+    "numericas__packed_cell_volume",
+    "categoricas__temperature_extremities_1.0",
+    "categoricas__temperature_extremities_2.0",
+    "categoricas__temperature_extremities_3.0",
+    "categoricas__temperature_extremities_4.0",
+    "categoricas__peripheral_pulse_1.0",
+    "categoricas__peripheral_pulse_2.0",
+    "categoricas__peripheral_pulse_3.0",
+    "categoricas__peripheral_pulse_4.0",
+    "categoricas__mucous_membranes_1.0",
+    "categoricas__mucous_membranes_2.0",
+    "categoricas__mucous_membranes_3.0",
+    "categoricas__mucous_membranes_4.0",
+    "categoricas__mucous_membranes_5.0",
+    "categoricas__mucous_membranes_6.0",
+    "categoricas__capillary_refill_time_1.0",
+    "categoricas__capillary_refill_time_2.0",
+    "categoricas__pain_1.0",
+    "categoricas__pain_2.0",
+    "categoricas__pain_3.0",
+    "categoricas__pain_4.0",
+    "categoricas__pain_5.0",
+    "categoricas__peristalsis_1.0",
+    "categoricas__peristalsis_2.0",
+    "categoricas__peristalsis_3.0",
+    "categoricas__peristalsis_4.0",
+    "categoricas__abdominal_distension_1.0",
+    "categoricas__abdominal_distension_2.0",
+    "categoricas__abdominal_distension_3.0",
+    "categoricas__abdominal_distension_4.0",
+    "categoricas__nasogastric_tube_1.0",
+    "categoricas__nasogastric_tube_2.0",
+    "categoricas__nasogastric_tube_3.0",
+    "categoricas__nasogastric_reflux_1.0",
+    "categoricas__nasogastric_reflux_2.0",
+    "categoricas__nasogastric_reflux_3.0",
+    "categoricas__rectal_exam_feces_1.0",
+    "categoricas__rectal_exam_feces_2.0",
+    "categoricas__rectal_exam_feces_3.0",
+    "categoricas__rectal_exam_feces_4.0"
+  ],
+  "predicciones": [
+    {
+      "registro": 1,
+      "observado": 0,
+      "probabilidad": 0.8523483351650342
+    },
+    {
+      "registro": 4,
+      "observado": 1,
+      "probabilidad": 0.9372952970061005
+    },
+    {
+      "registro": 5,
+      "observado": 0,
+      "probabilidad": 0.763630371438395
+    },
+    {
+      "registro": 11,
+      "observado": 1,
+      "probabilidad": 0.5791484510677033
+    },
+    {
+      "registro": 15,
+      "observado": 1,
+      "probabilidad": 0.6383497510220869
+    },
+    {
+      "registro": 18,
+      "observado": 0,
+      "probabilidad": 0.5292361257348966
+    },
+    {
+      "registro": 20,
+      "observado": 0,
+      "probabilidad": 0.7754518404670051
+    },
+    {
+      "registro": 31,
+      "observado": 1,
+      "probabilidad": 0.8908778332644288
+    },
+    {
+      "registro": 32,
+      "observado": 1,
+      "probabilidad": 0.8542476379765247
+    },
+    {
+      "registro": 36,
+      "observado": 1,
+      "probabilidad": 0.8964724957923303
+    },
+    {
+      "registro": 38,
+      "observado": 1,
+      "probabilidad": 0.7140439990265129
+    },
+    {
+      "registro": 39,
+      "observado": 0,
+      "probabilidad": 0.42000585121057654
+    },
+    {
+      "registro": 41,
+      "observado": 1,
+      "probabilidad": 0.855616043447293
+    },
+    {
+      "registro": 44,
+      "observado": 1,
+      "probabilidad": 0.8728671217426781
+    },
+    {
+      "registro": 47,
+      "observado": 1,
+      "probabilidad": 0.7806295923088761
+    },
+    {
+      "registro": 48,
+      "observado": 0,
+      "probabilidad": 0.1968020574787599
+    },
+    {
+      "registro": 50,
+      "observado": 0,
+      "probabilidad": 0.8169301753784766
+    },
+    {
+      "registro": 55,
+      "observado": 1,
+      "probabilidad": 0.8244422532295196
+    },
+    {
+      "registro": 56,
+      "observado": 1,
+      "probabilidad": 0.7795583549539183
+    },
+    {
+      "registro": 58,
+      "observado": 1,
+      "probabilidad": 0.6927231534508642
+    },
+    {
+      "registro": 59,
+      "observado": 1,
+      "probabilidad": 0.7804307571361149
+    },
+    {
+      "registro": 60,
+      "observado": 1,
+      "probabilidad": 0.8987321610358024
+    },
+    {
+      "registro": 62,
+      "observado": 0,
+      "probabilidad": 0.35057013801239584
+    },
+    {
+      "registro": 64,
+      "observado": 0,
+      "probabilidad": 0.8586669704384291
+    },
+    {
+      "registro": 66,
+      "observado": 1,
+      "probabilidad": 0.6346117627236987
+    },
+    {
+      "registro": 71,
+      "observado": 1,
+      "probabilidad": 0.7023010287728257
+    },
+    {
+      "registro": 74,
+      "observado": 1,
+      "probabilidad": 0.4636540617233695
+    },
+    {
+      "registro": 80,
+      "observado": 1,
+      "probabilidad": 0.7939678430929058
+    },
+    {
+      "registro": 82,
+      "observado": 1,
+      "probabilidad": 0.5886877929679669
+    },
+    {
+      "registro": 83,
+      "observado": 1,
+      "probabilidad": 0.8482269618178692
+    },
+    {
+      "registro": 84,
+      "observado": 1,
+      "probabilidad": 0.8042956242217164
+    },
+    {
+      "registro": 88,
+      "observado": 1,
+      "probabilidad": 0.4287837790627106
+    },
+    {
+      "registro": 92,
+      "observado": 1,
+      "probabilidad": 0.8244422532295196
+    },
+    {
+      "registro": 94,
+      "observado": 1,
+      "probabilidad": 0.7674854082959445
+    },
+    {
+      "registro": 96,
+      "observado": 1,
+      "probabilidad": 0.6349041615147366
+    },
+    {
+      "registro": 99,
+      "observado": 0,
+      "probabilidad": 0.3921438370320306
+    },
+    {
+      "registro": 104,
+      "observado": 1,
+      "probabilidad": 0.8512381493793606
+    },
+    {
+      "registro": 105,
+      "observado": 1,
+      "probabilidad": 0.6592283042531526
+    },
+    {
+      "registro": 113,
+      "observado": 1,
+      "probabilidad": 0.2741745633753342
+    },
+    {
+      "registro": 119,
+      "observado": 1,
+      "probabilidad": 0.685930414163562
+    },
+    {
+      "registro": 121,
+      "observado": 1,
+      "probabilidad": 0.5644248980717599
+    },
+    {
+      "registro": 122,
+      "observado": 1,
+      "probabilidad": 0.7115252762709037
+    },
+    {
+      "registro": 123,
+      "observado": 0,
+      "probabilidad": 0.3115220694722711
+    },
+    {
+      "registro": 125,
+      "observado": 1,
+      "probabilidad": 0.41820936969907735
+    },
+    {
+      "registro": 128,
+      "observado": 1,
+      "probabilidad": 0.7051910386723614
+    },
+    {
+      "registro": 130,
+      "observado": 1,
+      "probabilidad": 0.5071111998444515
+    },
+    {
+      "registro": 134,
+      "observado": 1,
+      "probabilidad": 0.42181998765651285
+    },
+    {
+      "registro": 138,
+      "observado": 1,
+      "probabilidad": 0.42590659085543586
+    },
+    {
+      "registro": 148,
+      "observado": 1,
+      "probabilidad": 0.4714818444497558
+    },
+    {
+      "registro": 150,
+      "observado": 0,
+      "probabilidad": 0.2308136254901635
+    },
+    {
+      "registro": 152,
+      "observado": 1,
+      "probabilidad": 0.6999744019753188
+    },
+    {
+      "registro": 157,
+      "observado": 0,
+      "probabilidad": 0.37860327421119744
+    },
+    {
+      "registro": 158,
+      "observado": 1,
+      "probabilidad": 0.7518533685843448
+    },
+    {
+      "registro": 160,
+      "observado": 0,
+      "probabilidad": 0.2626863068057491
+    },
+    {
+      "registro": 161,
+      "observado": 1,
+      "probabilidad": 0.5643439782946691
+    },
+    {
+      "registro": 162,
+      "observado": 1,
+      "probabilidad": 0.4761152832790542
+    },
+    {
+      "registro": 163,
+      "observado": 0,
+      "probabilidad": 0.5314674614040756
+    },
+    {
+      "registro": 167,
+      "observado": 0,
+      "probabilidad": 0.2937487486283948
+    },
+    {
+      "registro": 170,
+      "observado": 1,
+      "probabilidad": 0.7167283539590673
+    },
+    {
+      "registro": 171,
+      "observado": 0,
+      "probabilidad": 0.36335275351008195
+    },
+    {
+      "registro": 180,
+      "observado": 0,
+      "probabilidad": 0.8847331919277653
+    },
+    {
+      "registro": 182,
+      "observado": 0,
+      "probabilidad": 0.47982505740573206
+    },
+    {
+      "registro": 183,
+      "observado": 1,
+      "probabilidad": 0.8042956242217164
+    },
+    {
+      "registro": 190,
+      "observado": 1,
+      "probabilidad": 0.3878818424954485
+    },
+    {
+      "registro": 191,
+      "observado": 1,
+      "probabilidad": 0.4501001512150305
+    },
+    {
+      "registro": 192,
+      "observado": 0,
+      "probabilidad": 0.593106791878936
+    },
+    {
+      "registro": 193,
+      "observado": 1,
+      "probabilidad": 0.4869361595374102
+    },
+    {
+      "registro": 194,
+      "observado": 1,
+      "probabilidad": 0.8989800632280772
+    },
+    {
+      "registro": 196,
+      "observado": 0,
+      "probabilidad": 0.3614975838419337
+    },
+    {
+      "registro": 199,
+      "observado": 0,
+      "probabilidad": 0.40036444350617967
+    },
+    {
+      "registro": 200,
+      "observado": 0,
+      "probabilidad": 0.5334893455032259
+    },
+    {
+      "registro": 202,
+      "observado": 1,
+      "probabilidad": 0.7092003342069402
+    },
+    {
+      "registro": 204,
+      "observado": 0,
+      "probabilidad": 0.3771685795546247
+    },
+    {
+      "registro": 206,
+      "observado": 0,
+      "probabilidad": 0.8847331919277653
+    },
+    {
+      "registro": 209,
+      "observado": 1,
+      "probabilidad": 0.9479347481624046
+    },
+    {
+      "registro": 211,
+      "observado": 1,
+      "probabilidad": 0.557094558776906
+    },
+    {
+      "registro": 219,
+      "observado": 1,
+      "probabilidad": 0.47493582509651855
+    },
+    {
+      "registro": 220,
+      "observado": 1,
+      "probabilidad": 0.7835173168845448
+    },
+    {
+      "registro": 221,
+      "observado": 0,
+      "probabilidad": 0.8654127710627281
+    },
+    {
+      "registro": 225,
+      "observado": 1,
+      "probabilidad": 0.25767118185879456
+    },
+    {
+      "registro": 233,
+      "observado": 1,
+      "probabilidad": 0.4042784160239036
+    },
+    {
+      "registro": 236,
+      "observado": 1,
+      "probabilidad": 0.4636540617233695
+    },
+    {
+      "registro": 237,
+      "observado": 0,
+      "probabilidad": 0.3765723599215898
+    },
+    {
+      "registro": 240,
+      "observado": 1,
+      "probabilidad": 0.6172494718710689
+    },
+    {
+      "registro": 241,
+      "observado": 1,
+      "probabilidad": 0.8982957552034713
+    },
+    {
+      "registro": 242,
+      "observado": 0,
+      "probabilidad": 0.19205286144412978
+    },
+    {
+      "registro": 243,
+      "observado": 1,
+      "probabilidad": 0.6601068260232501
+    },
+    {
+      "registro": 246,
+      "observado": 1,
+      "probabilidad": 0.9119411371331794
+    },
+    {
+      "registro": 249,
+      "observado": 1,
+      "probabilidad": 0.8986176659106716
+    },
+    {
+      "registro": 254,
+      "observado": 0,
+      "probabilidad": 0.8898629732323791
+    },
+    {
+      "registro": 255,
+      "observado": 1,
+      "probabilidad": 0.8568499852905932
+    },
+    {
+      "registro": 256,
+      "observado": 1,
+      "probabilidad": 0.9208302444345097
+    },
+    {
+      "registro": 262,
+      "observado": 0,
+      "probabilidad": 0.3067641079380015
+    },
+    {
+      "registro": 263,
+      "observado": 0,
+      "probabilidad": 0.6072262394559942
+    },
+    {
+      "registro": 265,
+      "observado": 1,
+      "probabilidad": 0.5571625020630108
+    },
+    {
+      "registro": 276,
+      "observado": 1,
+      "probabilidad": 0.8934256683100866
+    },
+    {
+      "registro": 278,
+      "observado": 0,
+      "probabilidad": 0.565858633170338
+    },
+    {
+      "registro": 281,
+      "observado": 0,
+      "probabilidad": 0.2558369593413101
+    },
+    {
+      "registro": 284,
+      "observado": 1,
+      "probabilidad": 0.535846696026236
+    },
+    {
+      "registro": 293,
+      "observado": 1,
+      "probabilidad": 0.692035949316308
+    },
+    {
+      "registro": 300,
+      "observado": 0,
+      "probabilidad": 0.5102353663770874
+    }
+  ],
+  "segundos": 0.015488400000322144,
+  "pico_residente_mib": 144.2421875,
+  "residente_mib": 144.2421875,
+  "advertencias": [],
+  "C": 0.1,
+  "origen": "ajuste_nuevo"
+}
