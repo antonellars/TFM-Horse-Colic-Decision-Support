@@ -1,0 +1,12 @@
+modelo,externa,etapa,proteina,estrategia,parametros,roc_auc_medio,estado,reutilizado,seleccionado
+random_forest,5,ausencias,P1,E1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.736655383307169,correcto,False,True
+random_forest,5,ausencias,P1,E2,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7310732924758222,correcto,False,False
+random_forest,5,ausencias,P1,E3,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7037493398356492,correcto,False,False
+random_forest,5,hiperparametros,P1,E1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.736655383307169,correcto,True,False
+random_forest,5,hiperparametros,P1,E1,"{""max_depth"": 4, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7562632638525496,correcto,False,True
+random_forest,5,hiperparametros,P1,E1,"{""max_depth"": 4, ""max_features"": 0.5, ""min_samples_leaf"": 2}",0.7119755781586138,correcto,False,False
+random_forest,5,hiperparametros,P1,E1,"{""max_depth"": 4, ""max_features"": ""sqrt"", ""min_samples_leaf"": 5}",0.7438943655275501,correcto,False,False
+random_forest,5,hiperparametros,P1,E1,"{""max_depth"": 4, ""max_features"": 0.5, ""min_samples_leaf"": 5}",0.7102955810173072,correcto,False,False
+random_forest,5,hiperparametros,P1,E1,"{""max_depth"": null, ""max_features"": 0.5, ""min_samples_leaf"": 2}",0.6967631733070722,correcto,False,False
+random_forest,5,hiperparametros,P1,E1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 5}",0.7360313160164352,correcto,False,False
+random_forest,5,hiperparametros,P1,E1,"{""max_depth"": null, ""max_features"": 0.5, ""min_samples_leaf"": 5}",0.6954639289832741,correcto,False,False

@@ -1,0 +1,7 @@
+modelo,externa,etapa,proteina,estrategia,parametros,roc_auc_medio,estado,reutilizado,seleccionado
+logistica,3,ausencias,P1,E1,"{""C"": 1}",0.6861419931408411,correcto,False,False
+logistica,3,ausencias,P1,E2,"{""C"": 1}",0.6791945712164605,correcto,False,False
+logistica,3,ausencias,P1,E3,"{""C"": 1}",0.6891130311061188,correcto,False,True
+logistica,3,hiperparametros,P1,E3,"{""C"": 1}",0.6891130311061188,correcto,True,False
+logistica,3,hiperparametros,P1,E3,"{""C"": 0.1}",0.7062150151435866,correcto,False,True
+logistica,3,hiperparametros,P1,E3,"{""C"": 10}",0.6785055499629232,correcto,False,False

@@ -1,0 +1,15 @@
+modelo,externa,etapa,proteina,estrategia,parametros,roc_auc_medio,estado,reutilizado,seleccionado
+random_forest,5,proteina,P1,E1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.722821200239355,correcto,False,True
+random_forest,5,proteina,P2,E1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7218598661865031,correcto,False,False
+random_forest,5,proteina,P3,E1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7172969873490707,correcto,False,False
+random_forest,5,ausencias,P1,E1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.722821200239355,correcto,True,False
+random_forest,5,ausencias,P1,E2,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7318560944677016,correcto,False,True
+random_forest,5,ausencias,P1,E3,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.698376465080334,correcto,False,False
+random_forest,5,hiperparametros,P1,E2,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7318560944677016,correcto,True,False
+random_forest,5,hiperparametros,P1,E2,"{""max_depth"": 4, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7475094997044401,correcto,False,False
+random_forest,5,hiperparametros,P1,E2,"{""max_depth"": 4, ""max_features"": 0.5, ""min_samples_leaf"": 2}",0.7099946308651667,correcto,False,False
+random_forest,5,hiperparametros,P1,E2,"{""max_depth"": 4, ""max_features"": ""sqrt"", ""min_samples_leaf"": 5}",0.7479161291475279,correcto,False,True
+random_forest,5,hiperparametros,P1,E2,"{""max_depth"": 4, ""max_features"": 0.5, ""min_samples_leaf"": 5}",0.7067226837316123,correcto,False,False
+random_forest,5,hiperparametros,P1,E2,"{""max_depth"": null, ""max_features"": 0.5, ""min_samples_leaf"": 2}",0.694457140495087,correcto,False,False
+random_forest,5,hiperparametros,P1,E2,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 5}",0.7439273510330059,correcto,False,False
+random_forest,5,hiperparametros,P1,E2,"{""max_depth"": null, ""max_features"": 0.5, ""min_samples_leaf"": 5}",0.695564937157199,correcto,False,False

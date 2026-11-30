@@ -1,0 +1,280 @@
+externa,proteina,estrategia,variable,tipo,estado,escala,or,contraste,unidad,or_por_unidad,categoria,referencia
+1,P3,E1,rectal_temperature,numérica,estimada,0.5861469532717403,0.9327660707185924,1 DE después de imputación,°C,0.8880360118973754,,
+1,P3,E1,pulse,numérica,estimada,26.100872802416944,1.01410753463985,1 DE después de imputación,latido/min,1.0005368674730197,,
+1,P3,E1,respiratory_rate,numérica,estimada,15.172380028868703,1.3493262760120877,1 DE después de imputación,,,,
+1,P3,E1,nasogastric_reflux_ph,numérica,estimada,0.8140820005172282,0.9959103250333484,1 DE después de imputación,unidad pH,0.9949786838496266,,
+1,P3,E1,packed_cell_volume,numérica,estimada,10.029802749258847,0.993452547635967,1 DE después de imputación,,,,
+1,P3,E1,abdomcentesis_total_protein,numérica,estimada,1.2306463757242312,1.2126685516169058,1 DE después de imputación,g/dL,1.1696266656313663,,
+1,P3,E1,age,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+1,P3,E1,age,categórica,categoría ausente,,,categoría frente a referencia,,,2.0,1.0
+1,P3,E1,age,categórica,estimada,,0.9332518009504974,categoría frente a referencia,,,9.0,1.0
+1,P3,E1,temperature_extremities,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+1,P3,E1,temperature_extremities,categórica,estimada,,1.021594459521949,categoría frente a referencia,,,2.0,1.0
+1,P3,E1,temperature_extremities,categórica,estimada,,1.560718907903874,categoría frente a referencia,,,3.0,1.0
+1,P3,E1,temperature_extremities,categórica,estimada,,1.0908882568419351,categoría frente a referencia,,,4.0,1.0
+1,P3,E1,peripheral_pulse,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+1,P3,E1,peripheral_pulse,categórica,estimada,,1.145351894123634,categoría frente a referencia,,,2.0,1.0
+1,P3,E1,peripheral_pulse,categórica,estimada,,1.216391313786165,categoría frente a referencia,,,3.0,1.0
+1,P3,E1,peripheral_pulse,categórica,estimada,,1.2396135990278725,categoría frente a referencia,,,4.0,1.0
+1,P3,E1,mucous_membranes,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+1,P3,E1,mucous_membranes,categórica,estimada,,1.2763644715657627,categoría frente a referencia,,,2.0,1.0
+1,P3,E1,mucous_membranes,categórica,estimada,,1.293960505826087,categoría frente a referencia,,,3.0,1.0
+1,P3,E1,mucous_membranes,categórica,estimada,,1.4313315780929612,categoría frente a referencia,,,4.0,1.0
+1,P3,E1,mucous_membranes,categórica,estimada,,1.0742444055163922,categoría frente a referencia,,,5.0,1.0
+1,P3,E1,mucous_membranes,categórica,estimada,,1.0455318012046528,categoría frente a referencia,,,6.0,1.0
+1,P3,E1,capillary_refill_time,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+1,P3,E1,capillary_refill_time,categórica,estimada,,1.0451100867397023,categoría frente a referencia,,,2.0,1.0
+1,P3,E1,pain,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+1,P3,E1,pain,categórica,estimada,,1.7837689257493294,categoría frente a referencia,,,2.0,1.0
+1,P3,E1,pain,categórica,estimada,,1.9458724941568037,categoría frente a referencia,,,3.0,1.0
+1,P3,E1,pain,categórica,estimada,,2.087035190219496,categoría frente a referencia,,,4.0,1.0
+1,P3,E1,pain,categórica,estimada,,2.256111471043431,categoría frente a referencia,,,5.0,1.0
+1,P3,E1,peristalsis,categórica,estimada,,0.9635239737602074,categoría frente a referencia,,,1.0,2.0
+1,P3,E1,peristalsis,categórica,referencia,,1.0,categoría frente a referencia,,,2.0,2.0
+1,P3,E1,peristalsis,categórica,estimada,,1.4371810320221348,categoría frente a referencia,,,3.0,2.0
+1,P3,E1,peristalsis,categórica,estimada,,1.5851125981906848,categoría frente a referencia,,,4.0,2.0
+1,P3,E1,abdominal_distension,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+1,P3,E1,abdominal_distension,categórica,estimada,,0.9363490491717603,categoría frente a referencia,,,2.0,1.0
+1,P3,E1,abdominal_distension,categórica,estimada,,1.6163770270393925,categoría frente a referencia,,,3.0,1.0
+1,P3,E1,abdominal_distension,categórica,estimada,,1.4130737847646726,categoría frente a referencia,,,4.0,1.0
+1,P3,E1,nasogastric_tube,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+1,P3,E1,nasogastric_tube,categórica,estimada,,1.033617069617866,categoría frente a referencia,,,2.0,1.0
+1,P3,E1,nasogastric_tube,categórica,estimada,,0.7030045721360935,categoría frente a referencia,,,3.0,1.0
+1,P3,E1,nasogastric_reflux,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+1,P3,E1,nasogastric_reflux,categórica,estimada,,1.5072618301747152,categoría frente a referencia,,,2.0,1.0
+1,P3,E1,nasogastric_reflux,categórica,estimada,,1.363747029573691,categoría frente a referencia,,,3.0,1.0
+1,P3,E1,rectal_exam_feces,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+1,P3,E1,rectal_exam_feces,categórica,estimada,,1.312159318010026,categoría frente a referencia,,,2.0,1.0
+1,P3,E1,rectal_exam_feces,categórica,estimada,,1.435994841894326,categoría frente a referencia,,,3.0,1.0
+1,P3,E1,rectal_exam_feces,categórica,estimada,,1.2095541642241916,categoría frente a referencia,,,4.0,1.0
+1,P3,E1,abdomen,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+1,P3,E1,abdomen,categórica,estimada,,0.9851277958230062,categoría frente a referencia,,,2.0,1.0
+1,P3,E1,abdomen,categórica,estimada,,1.065269064669368,categoría frente a referencia,,,3.0,1.0
+1,P3,E1,abdomen,categórica,estimada,,1.9767112436514838,categoría frente a referencia,,,4.0,1.0
+1,P3,E1,abdomen,categórica,estimada,,1.4084613842582587,categoría frente a referencia,,,5.0,1.0
+1,P3,E1,abdominocentesis_appearance,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+1,P3,E1,abdominocentesis_appearance,categórica,estimada,,0.9621542344936005,categoría frente a referencia,,,2.0,1.0
+1,P3,E1,abdominocentesis_appearance,categórica,estimada,,1.433772184054506,categoría frente a referencia,,,3.0,1.0
+1,P3,E1,total_protein,,predictor excluido,,,,,,,
+2,P1,E3,rectal_temperature,numérica,estimada,0.6655374188599181,0.8038219972278383,1 DE después de imputación,°C,0.7202751820689567,,
+2,P1,E3,pulse,numérica,estimada,27.737213059410937,1.1906887054876072,1 DE después de imputación,latido/min,1.0063121750434219,,
+2,P1,E3,respiratory_rate,numérica,estimada,16.715575303464487,1.4711191432282782,1 DE después de imputación,,,,
+2,P1,E3,packed_cell_volume,numérica,estimada,9.986203072814885,1.0198180131341965,1 DE después de imputación,,,,
+2,P1,E3,total_protein,numérica,estimada,26.463175982848668,0.8951625638514223,1 DE después de imputación,,,,
+2,P1,E3,age,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+2,P1,E3,age,categórica,categoría ausente,,,categoría frente a referencia,,,2.0,1.0
+2,P1,E3,age,categórica,estimada,,0.8517320878851924,categoría frente a referencia,,,9.0,1.0
+2,P1,E3,temperature_extremities,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+2,P1,E3,temperature_extremities,categórica,estimada,,0.6417337625956097,categoría frente a referencia,,,2.0,1.0
+2,P1,E3,temperature_extremities,categórica,estimada,,1.6945114337379066,categoría frente a referencia,,,3.0,1.0
+2,P1,E3,temperature_extremities,categórica,estimada,,0.4542466783337629,categoría frente a referencia,,,4.0,1.0
+2,P1,E3,peripheral_pulse,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+2,P1,E3,peripheral_pulse,categórica,estimada,,1.5610285456421933,categoría frente a referencia,,,2.0,1.0
+2,P1,E3,peripheral_pulse,categórica,estimada,,1.4060733073804483,categoría frente a referencia,,,3.0,1.0
+2,P1,E3,peripheral_pulse,categórica,estimada,,1.7225017715552888,categoría frente a referencia,,,4.0,1.0
+2,P1,E3,mucous_membranes,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+2,P1,E3,mucous_membranes,categórica,estimada,,1.452456395880398,categoría frente a referencia,,,2.0,1.0
+2,P1,E3,mucous_membranes,categórica,estimada,,1.5831074062348462,categoría frente a referencia,,,3.0,1.0
+2,P1,E3,mucous_membranes,categórica,estimada,,1.3517683317293083,categoría frente a referencia,,,4.0,1.0
+2,P1,E3,mucous_membranes,categórica,estimada,,0.8401657157621854,categoría frente a referencia,,,5.0,1.0
+2,P1,E3,mucous_membranes,categórica,estimada,,0.8402945097565336,categoría frente a referencia,,,6.0,1.0
+2,P1,E3,capillary_refill_time,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+2,P1,E3,capillary_refill_time,categórica,estimada,,0.9840695240533301,categoría frente a referencia,,,2.0,1.0
+2,P1,E3,pain,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+2,P1,E3,pain,categórica,estimada,,2.52135454739885,categoría frente a referencia,,,2.0,1.0
+2,P1,E3,pain,categórica,estimada,,2.402720091517816,categoría frente a referencia,,,3.0,1.0
+2,P1,E3,pain,categórica,estimada,,4.1258158157615625,categoría frente a referencia,,,4.0,1.0
+2,P1,E3,pain,categórica,estimada,,4.802943769464906,categoría frente a referencia,,,5.0,1.0
+2,P1,E3,peristalsis,categórica,estimada,,0.42863693770950445,categoría frente a referencia,,,1.0,2.0
+2,P1,E3,peristalsis,categórica,referencia,,1.0,categoría frente a referencia,,,2.0,2.0
+2,P1,E3,peristalsis,categórica,estimada,,1.299902758918224,categoría frente a referencia,,,3.0,2.0
+2,P1,E3,peristalsis,categórica,estimada,,1.0838345521986092,categoría frente a referencia,,,4.0,2.0
+2,P1,E3,abdominal_distension,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+2,P1,E3,abdominal_distension,categórica,estimada,,0.4281179260427659,categoría frente a referencia,,,2.0,1.0
+2,P1,E3,abdominal_distension,categórica,estimada,,1.9919772433833112,categoría frente a referencia,,,3.0,1.0
+2,P1,E3,abdominal_distension,categórica,estimada,,1.4526819626084544,categoría frente a referencia,,,4.0,1.0
+2,P1,E3,nasogastric_tube,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+2,P1,E3,nasogastric_tube,categórica,estimada,,1.2783919990668895,categoría frente a referencia,,,2.0,1.0
+2,P1,E3,nasogastric_tube,categórica,estimada,,0.44779868507394455,categoría frente a referencia,,,3.0,1.0
+2,P1,E3,nasogastric_reflux,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+2,P1,E3,nasogastric_reflux,categórica,estimada,,0.8802479243453257,categoría frente a referencia,,,2.0,1.0
+2,P1,E3,nasogastric_reflux,categórica,estimada,,1.1566816404398659,categoría frente a referencia,,,3.0,1.0
+2,P1,E3,rectal_exam_feces,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+2,P1,E3,rectal_exam_feces,categórica,estimada,,0.6733775677545234,categoría frente a referencia,,,2.0,1.0
+2,P1,E3,rectal_exam_feces,categórica,estimada,,1.3899867766665093,categoría frente a referencia,,,3.0,1.0
+2,P1,E3,rectal_exam_feces,categórica,estimada,,1.3535852874682506,categoría frente a referencia,,,4.0,1.0
+2,P1,E3,abdomen,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+2,P1,E3,abdomen,categórica,estimada,,1.012447474665954,categoría frente a referencia,,,2.0,1.0
+2,P1,E3,abdomen,categórica,estimada,,1.7341694403636783,categoría frente a referencia,,,3.0,1.0
+2,P1,E3,abdomen,categórica,estimada,,13.30216541639934,categoría frente a referencia,,,4.0,1.0
+2,P1,E3,abdomen,categórica,estimada,,3.4418007858035624,categoría frente a referencia,,,5.0,1.0
+2,P1,E3,abdomcentesis_total_protein,,predictor excluido,,,,,,,
+2,P1,E3,abdominocentesis_appearance,,predictor excluido,,,,,,,
+2,P1,E3,nasogastric_reflux_ph,,predictor excluido,,,,,,,
+3,P3,E3,rectal_temperature,numérica,estimada,0.6782083999128206,0.9452883526109783,1 DE después de imputación,°C,0.9203864771630847,,
+3,P3,E3,pulse,numérica,estimada,28.301110328823146,1.1293249932494114,1 DE después de imputación,latido/min,1.0043066084414525,,
+3,P3,E3,respiratory_rate,numérica,estimada,16.272725197090324,1.3164453601149482,1 DE después de imputación,,,,
+3,P3,E3,packed_cell_volume,numérica,estimada,9.666030082764419,0.9922930536829696,1 DE después de imputación,,,,
+3,P3,E3,age,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+3,P3,E3,age,categórica,categoría ausente,,,categoría frente a referencia,,,2.0,1.0
+3,P3,E3,age,categórica,estimada,,0.9687950343960927,categoría frente a referencia,,,9.0,1.0
+3,P3,E3,temperature_extremities,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+3,P3,E3,temperature_extremities,categórica,estimada,,0.7443850320634207,categoría frente a referencia,,,2.0,1.0
+3,P3,E3,temperature_extremities,categórica,estimada,,1.0759848379310308,categoría frente a referencia,,,3.0,1.0
+3,P3,E3,temperature_extremities,categórica,estimada,,0.8569882878192462,categoría frente a referencia,,,4.0,1.0
+3,P3,E3,peripheral_pulse,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+3,P3,E3,peripheral_pulse,categórica,estimada,,1.1489393747246235,categoría frente a referencia,,,2.0,1.0
+3,P3,E3,peripheral_pulse,categórica,estimada,,1.3259908504277085,categoría frente a referencia,,,3.0,1.0
+3,P3,E3,peripheral_pulse,categórica,estimada,,1.1294057112237583,categoría frente a referencia,,,4.0,1.0
+3,P3,E3,mucous_membranes,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+3,P3,E3,mucous_membranes,categórica,estimada,,1.036348946719422,categoría frente a referencia,,,2.0,1.0
+3,P3,E3,mucous_membranes,categórica,estimada,,1.1650501741173094,categoría frente a referencia,,,3.0,1.0
+3,P3,E3,mucous_membranes,categórica,estimada,,1.1609877673751652,categoría frente a referencia,,,4.0,1.0
+3,P3,E3,mucous_membranes,categórica,estimada,,0.8763529306812262,categoría frente a referencia,,,5.0,1.0
+3,P3,E3,mucous_membranes,categórica,estimada,,0.955289466889203,categoría frente a referencia,,,6.0,1.0
+3,P3,E3,capillary_refill_time,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+3,P3,E3,capillary_refill_time,categórica,estimada,,0.8382986076789144,categoría frente a referencia,,,2.0,1.0
+3,P3,E3,pain,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+3,P3,E3,pain,categórica,estimada,,1.445102450727624,categoría frente a referencia,,,2.0,1.0
+3,P3,E3,pain,categórica,estimada,,1.8517801780234613,categoría frente a referencia,,,3.0,1.0
+3,P3,E3,pain,categórica,estimada,,2.1205560122417255,categoría frente a referencia,,,4.0,1.0
+3,P3,E3,pain,categórica,estimada,,2.235501862849092,categoría frente a referencia,,,5.0,1.0
+3,P3,E3,peristalsis,categórica,estimada,,0.7651315941420733,categoría frente a referencia,,,1.0,2.0
+3,P3,E3,peristalsis,categórica,referencia,,1.0,categoría frente a referencia,,,2.0,2.0
+3,P3,E3,peristalsis,categórica,estimada,,1.2689406603976527,categoría frente a referencia,,,3.0,2.0
+3,P3,E3,peristalsis,categórica,estimada,,1.3278205785947392,categoría frente a referencia,,,4.0,2.0
+3,P3,E3,abdominal_distension,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+3,P3,E3,abdominal_distension,categórica,estimada,,0.8290194823750037,categoría frente a referencia,,,2.0,1.0
+3,P3,E3,abdominal_distension,categórica,estimada,,1.7335546513344917,categoría frente a referencia,,,3.0,1.0
+3,P3,E3,abdominal_distension,categórica,estimada,,1.5102291923852025,categoría frente a referencia,,,4.0,1.0
+3,P3,E3,nasogastric_tube,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+3,P3,E3,nasogastric_tube,categórica,estimada,,1.0859806766489557,categoría frente a referencia,,,2.0,1.0
+3,P3,E3,nasogastric_tube,categórica,estimada,,0.8801554274511857,categoría frente a referencia,,,3.0,1.0
+3,P3,E3,nasogastric_reflux,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+3,P3,E3,nasogastric_reflux,categórica,estimada,,1.5792647291635968,categoría frente a referencia,,,2.0,1.0
+3,P3,E3,nasogastric_reflux,categórica,estimada,,1.491289215862896,categoría frente a referencia,,,3.0,1.0
+3,P3,E3,rectal_exam_feces,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+3,P3,E3,rectal_exam_feces,categórica,estimada,,1.008957566376803,categoría frente a referencia,,,2.0,1.0
+3,P3,E3,rectal_exam_feces,categórica,estimada,,1.0134435086755682,categoría frente a referencia,,,3.0,1.0
+3,P3,E3,rectal_exam_feces,categórica,estimada,,0.9980367246687879,categoría frente a referencia,,,4.0,1.0
+3,P3,E3,abdomen,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+3,P3,E3,abdomen,categórica,estimada,,1.0682907411525646,categoría frente a referencia,,,2.0,1.0
+3,P3,E3,abdomen,categórica,estimada,,1.2040513318252417,categoría frente a referencia,,,3.0,1.0
+3,P3,E3,abdomen,categórica,estimada,,2.162779704190315,categoría frente a referencia,,,4.0,1.0
+3,P3,E3,abdomen,categórica,estimada,,1.6948533552692975,categoría frente a referencia,,,5.0,1.0
+3,P3,E3,abdomcentesis_total_protein,,predictor excluido,,,,,,,
+3,P3,E3,abdominocentesis_appearance,,predictor excluido,,,,,,,
+3,P3,E3,nasogastric_reflux_ph,,predictor excluido,,,,,,,
+3,P3,E3,total_protein,,predictor excluido,,,,,,,
+4,P1,E3,rectal_temperature,numérica,estimada,0.6822804380642497,0.8696674830563891,1 DE después de imputación,°C,0.8149137978069572,,
+4,P1,E3,pulse,numérica,estimada,28.43943206339729,1.2092006953345837,1 DE después de imputación,latido/min,1.006701800000952,,
+4,P1,E3,respiratory_rate,numérica,estimada,16.089276511770855,1.3001771275386385,1 DE después de imputación,,,,
+4,P1,E3,packed_cell_volume,numérica,estimada,10.029685859685813,0.9147088285581916,1 DE después de imputación,,,,
+4,P1,E3,total_protein,numérica,estimada,26.45814934891185,0.8054016139521447,1 DE después de imputación,,,,
+4,P1,E3,age,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+4,P1,E3,age,categórica,categoría ausente,,,categoría frente a referencia,,,2.0,1.0
+4,P1,E3,age,categórica,estimada,,1.056595915761608,categoría frente a referencia,,,9.0,1.0
+4,P1,E3,temperature_extremities,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+4,P1,E3,temperature_extremities,categórica,estimada,,0.8906149689622336,categoría frente a referencia,,,2.0,1.0
+4,P1,E3,temperature_extremities,categórica,estimada,,1.1768756174706039,categoría frente a referencia,,,3.0,1.0
+4,P1,E3,temperature_extremities,categórica,estimada,,1.0127683245563321,categoría frente a referencia,,,4.0,1.0
+4,P1,E3,peripheral_pulse,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+4,P1,E3,peripheral_pulse,categórica,estimada,,1.3923416647022673,categoría frente a referencia,,,2.0,1.0
+4,P1,E3,peripheral_pulse,categórica,estimada,,1.4845998091635177,categoría frente a referencia,,,3.0,1.0
+4,P1,E3,peripheral_pulse,categórica,estimada,,1.5435027405122512,categoría frente a referencia,,,4.0,1.0
+4,P1,E3,mucous_membranes,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+4,P1,E3,mucous_membranes,categórica,estimada,,1.2318492731143609,categoría frente a referencia,,,2.0,1.0
+4,P1,E3,mucous_membranes,categórica,estimada,,1.2189776862107025,categoría frente a referencia,,,3.0,1.0
+4,P1,E3,mucous_membranes,categórica,estimada,,1.2899484969945996,categoría frente a referencia,,,4.0,1.0
+4,P1,E3,mucous_membranes,categórica,estimada,,1.0403577184744937,categoría frente a referencia,,,5.0,1.0
+4,P1,E3,mucous_membranes,categórica,estimada,,0.9363904918058887,categoría frente a referencia,,,6.0,1.0
+4,P1,E3,capillary_refill_time,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+4,P1,E3,capillary_refill_time,categórica,estimada,,1.1188367426794992,categoría frente a referencia,,,2.0,1.0
+4,P1,E3,pain,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+4,P1,E3,pain,categórica,estimada,,1.4126164490160202,categoría frente a referencia,,,2.0,1.0
+4,P1,E3,pain,categórica,estimada,,1.3205371299046207,categoría frente a referencia,,,3.0,1.0
+4,P1,E3,pain,categórica,estimada,,1.6745657904353481,categoría frente a referencia,,,4.0,1.0
+4,P1,E3,pain,categórica,estimada,,1.7653845401744932,categoría frente a referencia,,,5.0,1.0
+4,P1,E3,peristalsis,categórica,estimada,,0.6694529008214346,categoría frente a referencia,,,1.0,2.0
+4,P1,E3,peristalsis,categórica,referencia,,1.0,categoría frente a referencia,,,2.0,2.0
+4,P1,E3,peristalsis,categórica,estimada,,1.1833383629674556,categoría frente a referencia,,,3.0,2.0
+4,P1,E3,peristalsis,categórica,estimada,,1.1698721045591425,categoría frente a referencia,,,4.0,2.0
+4,P1,E3,abdominal_distension,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+4,P1,E3,abdominal_distension,categórica,estimada,,0.8027610420201226,categoría frente a referencia,,,2.0,1.0
+4,P1,E3,abdominal_distension,categórica,estimada,,1.4685721043670763,categoría frente a referencia,,,3.0,1.0
+4,P1,E3,abdominal_distension,categórica,estimada,,1.2334157252675444,categoría frente a referencia,,,4.0,1.0
+4,P1,E3,nasogastric_tube,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+4,P1,E3,nasogastric_tube,categórica,estimada,,1.0344711736576366,categoría frente a referencia,,,2.0,1.0
+4,P1,E3,nasogastric_tube,categórica,estimada,,0.9158683270500728,categoría frente a referencia,,,3.0,1.0
+4,P1,E3,nasogastric_reflux,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+4,P1,E3,nasogastric_reflux,categórica,estimada,,1.3990987310431804,categoría frente a referencia,,,2.0,1.0
+4,P1,E3,nasogastric_reflux,categórica,estimada,,1.5467340951855029,categoría frente a referencia,,,3.0,1.0
+4,P1,E3,rectal_exam_feces,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+4,P1,E3,rectal_exam_feces,categórica,estimada,,0.9528684265197493,categoría frente a referencia,,,2.0,1.0
+4,P1,E3,rectal_exam_feces,categórica,estimada,,0.9680030741302372,categoría frente a referencia,,,3.0,1.0
+4,P1,E3,rectal_exam_feces,categórica,estimada,,1.0209027249110605,categoría frente a referencia,,,4.0,1.0
+4,P1,E3,abdomen,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+4,P1,E3,abdomen,categórica,estimada,,0.8617871550719889,categoría frente a referencia,,,2.0,1.0
+4,P1,E3,abdomen,categórica,estimada,,1.0114768056257848,categoría frente a referencia,,,3.0,1.0
+4,P1,E3,abdomen,categórica,estimada,,1.9423293503791468,categoría frente a referencia,,,4.0,1.0
+4,P1,E3,abdomen,categórica,estimada,,1.3486003491945475,categoría frente a referencia,,,5.0,1.0
+4,P1,E3,abdomcentesis_total_protein,,predictor excluido,,,,,,,
+4,P1,E3,abdominocentesis_appearance,,predictor excluido,,,,,,,
+4,P1,E3,nasogastric_reflux_ph,,predictor excluido,,,,,,,
+5,P2,E2,rectal_temperature,numérica,estimada,0.6634777082186072,0.8189372784390653,1 DE después de imputación,°C,0.7400320506623242,,
+5,P2,E2,pulse,numérica,estimada,27.17227020698488,1.132182566531877,1 DE después de imputación,latido/min,1.004579348135229,,
+5,P2,E2,respiratory_rate,numérica,estimada,15.834412551784444,1.3567368547424006,1 DE después de imputación,,,,
+5,P2,E2,nasogastric_reflux_ph,numérica,estimada,0.8295285053173886,1.0579693976186595,1 DE después de imputación,unidad pH,1.0702923685074277,,
+5,P2,E2,packed_cell_volume,numérica,estimada,9.924996778233663,0.9656711571146775,1 DE después de imputación,,,,
+5,P2,E2,total_protein,numérica,estimada,1.0218405330552824,1.3190455124828293,1 DE después de imputación,,,,
+5,P2,E2,abdomcentesis_total_protein,numérica,estimada,1.296435295053437,1.075586660567384,1 DE después de imputación,g/dL,1.0578145932235863,,
+5,P2,E2,age,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+5,P2,E2,age,categórica,categoría ausente,,,categoría frente a referencia,,,2.0,1.0
+5,P2,E2,age,categórica,estimada,,1.0442395468615966,categoría frente a referencia,,,9.0,1.0
+5,P2,E2,temperature_extremities,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+5,P2,E2,temperature_extremities,categórica,estimada,,0.7409702507458138,categoría frente a referencia,,,2.0,1.0
+5,P2,E2,temperature_extremities,categórica,estimada,,1.148910784641431,categoría frente a referencia,,,3.0,1.0
+5,P2,E2,temperature_extremities,categórica,estimada,,0.8993712683567733,categoría frente a referencia,,,4.0,1.0
+5,P2,E2,peripheral_pulse,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+5,P2,E2,peripheral_pulse,categórica,estimada,,1.0678475441935216,categoría frente a referencia,,,2.0,1.0
+5,P2,E2,peripheral_pulse,categórica,estimada,,1.321898617752301,categoría frente a referencia,,,3.0,1.0
+5,P2,E2,peripheral_pulse,categórica,estimada,,1.2315366289789846,categoría frente a referencia,,,4.0,1.0
+5,P2,E2,mucous_membranes,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+5,P2,E2,mucous_membranes,categórica,estimada,,1.0564844746375592,categoría frente a referencia,,,2.0,1.0
+5,P2,E2,mucous_membranes,categórica,estimada,,1.095575747799867,categoría frente a referencia,,,3.0,1.0
+5,P2,E2,mucous_membranes,categórica,estimada,,1.175806021990446,categoría frente a referencia,,,4.0,1.0
+5,P2,E2,mucous_membranes,categórica,estimada,,1.042645867976154,categoría frente a referencia,,,5.0,1.0
+5,P2,E2,mucous_membranes,categórica,estimada,,1.0188885435221682,categoría frente a referencia,,,6.0,1.0
+5,P2,E2,capillary_refill_time,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+5,P2,E2,capillary_refill_time,categórica,estimada,,0.9689991310153563,categoría frente a referencia,,,2.0,1.0
+5,P2,E2,pain,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+5,P2,E2,pain,categórica,estimada,,1.467230428043492,categoría frente a referencia,,,2.0,1.0
+5,P2,E2,pain,categórica,estimada,,1.7307074133713118,categoría frente a referencia,,,3.0,1.0
+5,P2,E2,pain,categórica,estimada,,1.6525107168361546,categoría frente a referencia,,,4.0,1.0
+5,P2,E2,pain,categórica,estimada,,2.014804199746279,categoría frente a referencia,,,5.0,1.0
+5,P2,E2,peristalsis,categórica,estimada,,0.8925038127664988,categoría frente a referencia,,,1.0,2.0
+5,P2,E2,peristalsis,categórica,referencia,,1.0,categoría frente a referencia,,,2.0,2.0
+5,P2,E2,peristalsis,categórica,estimada,,1.2374213685685207,categoría frente a referencia,,,3.0,2.0
+5,P2,E2,peristalsis,categórica,estimada,,1.4996720232272203,categoría frente a referencia,,,4.0,2.0
+5,P2,E2,abdominal_distension,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+5,P2,E2,abdominal_distension,categórica,estimada,,0.958887985094007,categoría frente a referencia,,,2.0,1.0
+5,P2,E2,abdominal_distension,categórica,estimada,,1.621459131134936,categoría frente a referencia,,,3.0,1.0
+5,P2,E2,abdominal_distension,categórica,estimada,,1.7616587047593057,categoría frente a referencia,,,4.0,1.0
+5,P2,E2,nasogastric_tube,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+5,P2,E2,nasogastric_tube,categórica,estimada,,1.386175691601922,categoría frente a referencia,,,2.0,1.0
+5,P2,E2,nasogastric_tube,categórica,estimada,,0.9464397764239639,categoría frente a referencia,,,3.0,1.0
+5,P2,E2,nasogastric_reflux,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+5,P2,E2,nasogastric_reflux,categórica,estimada,,1.184783056704413,categoría frente a referencia,,,2.0,1.0
+5,P2,E2,nasogastric_reflux,categórica,estimada,,1.2206299859946104,categoría frente a referencia,,,3.0,1.0
+5,P2,E2,rectal_exam_feces,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+5,P2,E2,rectal_exam_feces,categórica,estimada,,0.9997819108927964,categoría frente a referencia,,,2.0,1.0
+5,P2,E2,rectal_exam_feces,categórica,estimada,,1.1997032303875679,categoría frente a referencia,,,3.0,1.0
+5,P2,E2,rectal_exam_feces,categórica,estimada,,1.2272982677043567,categoría frente a referencia,,,4.0,1.0
+5,P2,E2,abdomen,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+5,P2,E2,abdomen,categórica,estimada,,0.9956466266151598,categoría frente a referencia,,,2.0,1.0
+5,P2,E2,abdomen,categórica,estimada,,1.1416298734246046,categoría frente a referencia,,,3.0,1.0
+5,P2,E2,abdomen,categórica,estimada,,2.0048993254705927,categoría frente a referencia,,,4.0,1.0
+5,P2,E2,abdomen,categórica,estimada,,1.6140746605857152,categoría frente a referencia,,,5.0,1.0
+5,P2,E2,abdominocentesis_appearance,categórica,referencia,,1.0,categoría frente a referencia,,,1.0,1.0
+5,P2,E2,abdominocentesis_appearance,categórica,estimada,,1.4529805773316744,categoría frente a referencia,,,2.0,1.0
+5,P2,E2,abdominocentesis_appearance,categórica,estimada,,1.9614496891223663,categoría frente a referencia,,,3.0,1.0

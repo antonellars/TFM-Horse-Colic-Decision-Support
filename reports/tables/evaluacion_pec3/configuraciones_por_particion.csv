@@ -1,0 +1,16 @@
+modelo,externa,proteina,estrategia,hiperparametros,umbral,sensibilidad_interna,especificidad_interna,pipeline
+logistica,1,P3,E1,"{""C"": 0.1}",0.5551720685545978,0.8133333333333334,0.6022727272727273,logistica_externa_1.joblib
+cart,1,P2,E1,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.6666666666666666,0.66,0.625,cart_externa_1.joblib
+random_forest,1,P2,E1,"{""max_depth"": 4, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.5816201224247787,0.82,0.6022727272727273,random_forest_externa_1.joblib
+logistica,2,P1,E3,"{""C"": 1}",0.5350161519660988,0.869281045751634,0.6428571428571429,logistica_externa_2.joblib
+cart,2,P3,E1,"{""max_depth"": 3, ""min_samples_leaf"": 5}",0.7368421052631579,0.5294117647058824,0.6666666666666666,cart_externa_2.joblib
+random_forest,2,P2,E1,"{""max_depth"": 4, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.5817069585417123,0.8366013071895425,0.6071428571428571,random_forest_externa_2.joblib
+logistica,3,P3,E3,"{""C"": 0.1}",0.6027500503916827,0.7449664429530202,0.6067415730337079,logistica_externa_3.joblib
+cart,3,P2,E3,"{""max_depth"": null, ""min_samples_leaf"": 5}",0.7777777777777778,0.6711409395973155,0.6067415730337079,cart_externa_3.joblib
+random_forest,3,P2,E1,"{""max_depth"": 4, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.5847803505101088,0.8120805369127517,0.6067415730337079,random_forest_externa_3.joblib
+logistica,4,P1,E3,"{""C"": 0.1}",0.5694950829379369,0.7935483870967742,0.6097560975609756,logistica_externa_4.joblib
+cart,4,P3,E2,"{""max_depth"": 5, ""min_samples_leaf"": 2}",0.8333333333333334,0.6903225806451613,0.6097560975609756,cart_externa_4.joblib
+random_forest,4,P1,E3,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.5723971792096793,0.7935483870967742,0.6097560975609756,random_forest_externa_4.joblib
+logistica,5,P2,E2,"{""C"": 0.1}",0.5592892878993453,0.7986577181208053,0.6067415730337079,logistica_externa_5.joblib
+cart,5,P3,E3,"{""max_depth"": 5, ""min_samples_leaf"": 2}",0.7777777777777778,0.7114093959731543,0.6067415730337079,cart_externa_5.joblib
+random_forest,5,P2,E2,"{""max_depth"": 4, ""max_features"": ""sqrt"", ""min_samples_leaf"": 5}",0.5681011976642965,0.785234899328859,0.6067415730337079,random_forest_externa_5.joblib

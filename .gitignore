@@ -216,3 +216,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Datos externos descargados para análisis complementarios
+/data/external/cache/

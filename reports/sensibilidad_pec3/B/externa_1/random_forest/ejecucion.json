@@ -1,0 +1,23 @@
+{
+  "modelo": "random_forest",
+  "externa": 1,
+  "estado": "completo",
+  "proteina": "P2",
+  "estrategia": "E1",
+  "parametros": {
+    "max_depth": 4,
+    "min_samples_leaf": 2,
+    "max_features": "sqrt"
+  },
+  "umbral": 0.597988933651617,
+  "especificidad_interna": 0.6022727272727273,
+  "sensibilidad_interna": 0.7733333333333333,
+  "ajustes_busqueda": 36,
+  "reajustes_externos": 1,
+  "ajustes_adicionales_umbral": 0,
+  "segundos_externo": 0.1397821999998996,
+  "avisos_externos": [],
+  "pipeline": "models/sensibilidad_pec3/B/random_forest_externa_1.joblib",
+  "segundos": 5.799517199999855,
+  "pico_residente_mib": 146.70703125
+}

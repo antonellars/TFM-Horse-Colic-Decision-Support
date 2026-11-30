@@ -1,0 +1,176 @@
+modelo,externa,etapa,proteina,estrategia,parametros,roc_auc_medio,estado,reutilizado,seleccionado
+logistica,1,proteina,P1,E1,"{""C"": 1}",0.7218930847861665,correcto,False,False
+logistica,1,proteina,P2,E1,"{""C"": 1}",0.7225708719419411,correcto,False,False
+logistica,1,proteina,P3,E1,"{""C"": 1}",0.728599260045801,correcto,False,True
+logistica,1,ausencias,P3,E1,"{""C"": 1}",0.728599260045801,correcto,True,True
+logistica,1,ausencias,P3,E2,"{""C"": 1}",0.7214473274221702,correcto,False,False
+logistica,1,ausencias,P3,E3,"{""C"": 1}",0.7086003793550963,correcto,False,False
+logistica,1,hiperparametros,P3,E1,"{""C"": 1}",0.728599260045801,correcto,True,False
+logistica,1,hiperparametros,P3,E1,"{""C"": 0.1}",0.7542446023578101,correcto,False,True
+logistica,1,hiperparametros,P3,E1,"{""C"": 10}",0.7063248538091306,correcto,False,False
+cart,1,proteina,P1,E1,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.6426388019155315,correcto,False,False
+cart,1,proteina,P2,E1,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.6857348568040393,correcto,False,True
+cart,1,proteina,P3,E1,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.6809373307800981,correcto,False,False
+cart,1,ausencias,P2,E1,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.6857348568040393,correcto,True,True
+cart,1,ausencias,P2,E2,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.6024164223849758,correcto,False,False
+cart,1,ausencias,P2,E3,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.6412573624837775,correcto,False,False
+cart,1,hiperparametros,P2,E1,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.6857348568040393,correcto,True,True
+cart,1,hiperparametros,P2,E1,"{""max_depth"": 3, ""min_samples_leaf"": 2}",0.6369667020610418,correcto,False,False
+cart,1,hiperparametros,P2,E1,"{""max_depth"": 3, ""min_samples_leaf"": 5}",0.639924249987143,correcto,False,False
+cart,1,hiperparametros,P2,E1,"{""max_depth"": 5, ""min_samples_leaf"": 2}",0.6773775490756623,correcto,False,False
+cart,1,hiperparametros,P2,E1,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.6614379796769734,correcto,False,False
+cart,1,hiperparametros,P2,E1,"{""max_depth"": null, ""min_samples_leaf"": 5}",0.6487487180883408,correcto,False,False
+random_forest,1,proteina,P1,E1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7263187429854097,correcto,False,False
+random_forest,1,proteina,P2,E1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7398722172307077,correcto,False,True
+random_forest,1,proteina,P3,E1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7274574133064698,correcto,False,False
+random_forest,1,ausencias,P2,E1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7398722172307077,correcto,True,True
+random_forest,1,ausencias,P2,E2,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7344095340950686,correcto,False,False
+random_forest,1,ausencias,P2,E3,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7194549568763406,correcto,False,False
+random_forest,1,hiperparametros,P2,E1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7398722172307077,correcto,True,False
+random_forest,1,hiperparametros,P2,E1,"{""max_depth"": 4, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7469955620899018,correcto,False,True
+random_forest,1,hiperparametros,P2,E1,"{""max_depth"": 4, ""max_features"": 0.5, ""min_samples_leaf"": 2}",0.7354943565635389,correcto,False,False
+random_forest,1,hiperparametros,P2,E1,"{""max_depth"": 4, ""max_features"": ""sqrt"", ""min_samples_leaf"": 5}",0.7401161964055046,correcto,False,False
+random_forest,1,hiperparametros,P2,E1,"{""max_depth"": 4, ""max_features"": 0.5, ""min_samples_leaf"": 5}",0.7271849976252492,correcto,False,False
+random_forest,1,hiperparametros,P2,E1,"{""max_depth"": null, ""max_features"": 0.5, ""min_samples_leaf"": 2}",0.722134946348783,correcto,False,False
+random_forest,1,hiperparametros,P2,E1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 5}",0.7348345691112987,correcto,False,False
+random_forest,1,hiperparametros,P2,E1,"{""max_depth"": null, ""max_features"": 0.5, ""min_samples_leaf"": 5}",0.726224811759403,correcto,False,False
+logistica,2,proteina,P1,E1,"{""C"": 1}",0.7884727550154652,correcto,False,True
+logistica,2,proteina,P2,E1,"{""C"": 1}",0.7863286112533424,correcto,False,False
+logistica,2,proteina,P3,E1,"{""C"": 1}",0.7883050337167749,correcto,False,False
+logistica,2,ausencias,P1,E1,"{""C"": 1}",0.7884727550154652,correcto,True,False
+logistica,2,ausencias,P1,E2,"{""C"": 1}",0.7777753162040879,correcto,False,False
+logistica,2,ausencias,P1,E3,"{""C"": 1}",0.7886548733045761,correcto,False,True
+logistica,2,hiperparametros,P1,E3,"{""C"": 1}",0.7886548733045761,correcto,True,True
+logistica,2,hiperparametros,P1,E3,"{""C"": 0.1}",0.7835617275116373,correcto,False,False
+logistica,2,hiperparametros,P1,E3,"{""C"": 10}",0.7747980721559831,correcto,False,False
+cart,2,proteina,P1,E1,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.6056193398558323,correcto,False,False
+cart,2,proteina,P2,E1,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.5514452366994277,correcto,False,False
+cart,2,proteina,P3,E1,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.6113890572695756,correcto,False,True
+cart,2,ausencias,P3,E1,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.6113890572695756,correcto,True,True
+cart,2,ausencias,P3,E2,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.6045007404863146,correcto,False,False
+cart,2,ausencias,P3,E3,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.6069919392825958,correcto,False,False
+cart,2,hiperparametros,P3,E1,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.6113890572695756,correcto,True,False
+cart,2,hiperparametros,P3,E1,"{""max_depth"": 3, ""min_samples_leaf"": 2}",0.6375471192061054,correcto,False,False
+cart,2,hiperparametros,P3,E1,"{""max_depth"": 3, ""min_samples_leaf"": 5}",0.6532746863225057,correcto,False,True
+cart,2,hiperparametros,P3,E1,"{""max_depth"": 5, ""min_samples_leaf"": 2}",0.623498817801496,correcto,False,False
+cart,2,hiperparametros,P3,E1,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.6378423016809446,correcto,False,False
+cart,2,hiperparametros,P3,E1,"{""max_depth"": null, ""min_samples_leaf"": 5}",0.6194712948916515,correcto,False,False
+random_forest,2,proteina,P1,E1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7767472328498175,correcto,False,False
+random_forest,2,proteina,P2,E1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7774201089297597,correcto,False,True
+random_forest,2,proteina,P3,E1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7753311035702005,correcto,False,False
+random_forest,2,ausencias,P2,E1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7774201089297597,correcto,True,True
+random_forest,2,ausencias,P2,E2,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7701808814949803,correcto,False,False
+random_forest,2,ausencias,P2,E3,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7720622001436802,correcto,False,False
+random_forest,2,hiperparametros,P2,E1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7774201089297597,correcto,True,False
+random_forest,2,hiperparametros,P2,E1,"{""max_depth"": 4, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7945730173218318,correcto,False,True
+random_forest,2,hiperparametros,P2,E1,"{""max_depth"": 4, ""max_features"": 0.5, ""min_samples_leaf"": 2}",0.7563017904891945,correcto,False,False
+random_forest,2,hiperparametros,P2,E1,"{""max_depth"": 4, ""max_features"": ""sqrt"", ""min_samples_leaf"": 5}",0.7942994745038424,correcto,False,False
+random_forest,2,hiperparametros,P2,E1,"{""max_depth"": 4, ""max_features"": 0.5, ""min_samples_leaf"": 5}",0.756873754062427,correcto,False,False
+random_forest,2,hiperparametros,P2,E1,"{""max_depth"": null, ""max_features"": 0.5, ""min_samples_leaf"": 2}",0.7439977652896909,correcto,False,False
+random_forest,2,hiperparametros,P2,E1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 5}",0.7826129247813615,correcto,False,False
+random_forest,2,hiperparametros,P2,E1,"{""max_depth"": null, ""max_features"": 0.5, ""min_samples_leaf"": 5}",0.7528472004458112,correcto,False,False
+logistica,3,proteina,P1,E1,"{""C"": 1}",0.700586499607237,correcto,False,False
+logistica,3,proteina,P2,E1,"{""C"": 1}",0.7058143107106242,correcto,False,False
+logistica,3,proteina,P3,E1,"{""C"": 1}",0.7059119302782898,correcto,False,True
+logistica,3,ausencias,P3,E1,"{""C"": 1}",0.7059119302782898,correcto,True,False
+logistica,3,ausencias,P3,E2,"{""C"": 1}",0.7085354087370216,correcto,False,False
+logistica,3,ausencias,P3,E3,"{""C"": 1}",0.7102755379541094,correcto,False,True
+logistica,3,hiperparametros,P3,E3,"{""C"": 1}",0.7102755379541094,correcto,True,False
+logistica,3,hiperparametros,P3,E3,"{""C"": 0.1}",0.7219694294867106,correcto,False,True
+logistica,3,hiperparametros,P3,E3,"{""C"": 10}",0.7080551105320692,correcto,False,False
+cart,3,proteina,P1,E1,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.6316244985599825,correcto,False,False
+cart,3,proteina,P2,E1,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.635566312740852,correcto,False,True
+cart,3,proteina,P3,E1,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.6339604194874933,correcto,False,False
+cart,3,ausencias,P2,E1,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.635566312740852,correcto,True,False
+cart,3,ausencias,P2,E2,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.618934318689503,correcto,False,False
+cart,3,ausencias,P2,E3,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.6453740677098972,correcto,False,True
+cart,3,hiperparametros,P2,E3,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.6453740677098972,correcto,True,False
+cart,3,hiperparametros,P2,E3,"{""max_depth"": 3, ""min_samples_leaf"": 2}",0.6132522335575331,correcto,False,False
+cart,3,hiperparametros,P2,E3,"{""max_depth"": 3, ""min_samples_leaf"": 5}",0.6111914082248183,correcto,False,False
+cart,3,hiperparametros,P2,E3,"{""max_depth"": 5, ""min_samples_leaf"": 2}",0.6317529181008443,correcto,False,False
+cart,3,hiperparametros,P2,E3,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.6445197574229832,correcto,False,False
+cart,3,hiperparametros,P2,E3,"{""max_depth"": null, ""min_samples_leaf"": 5}",0.6568879229449506,correcto,False,True
+random_forest,3,proteina,P1,E1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7287461290629493,correcto,False,False
+random_forest,3,proteina,P2,E1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7362799802603951,correcto,False,True
+random_forest,3,proteina,P3,E1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7237611125859974,correcto,False,False
+random_forest,3,ausencias,P2,E1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7362799802603951,correcto,True,True
+random_forest,3,ausencias,P2,E2,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.6971054664315033,correcto,False,False
+random_forest,3,ausencias,P2,E3,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7320056511588771,correcto,False,False
+random_forest,3,hiperparametros,P2,E1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7362799802603951,correcto,True,False
+random_forest,3,hiperparametros,P2,E1,"{""max_depth"": 4, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7504298249113917,correcto,False,True
+random_forest,3,hiperparametros,P2,E1,"{""max_depth"": 4, ""max_features"": 0.5, ""min_samples_leaf"": 2}",0.723606410443968,correcto,False,False
+random_forest,3,hiperparametros,P2,E1,"{""max_depth"": 4, ""max_features"": ""sqrt"", ""min_samples_leaf"": 5}",0.7406588206127376,correcto,False,False
+random_forest,3,hiperparametros,P2,E1,"{""max_depth"": 4, ""max_features"": 0.5, ""min_samples_leaf"": 5}",0.7052160930041115,correcto,False,False
+random_forest,3,hiperparametros,P2,E1,"{""max_depth"": null, ""max_features"": 0.5, ""min_samples_leaf"": 2}",0.710022539544429,correcto,False,False
+random_forest,3,hiperparametros,P2,E1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 5}",0.7245298853305765,correcto,False,False
+random_forest,3,hiperparametros,P2,E1,"{""max_depth"": null, ""max_features"": 0.5, ""min_samples_leaf"": 5}",0.6993766911105621,correcto,False,False
+logistica,4,proteina,P1,E1,"{""C"": 1}",0.723270857042945,correcto,False,True
+logistica,4,proteina,P2,E1,"{""C"": 1}",0.7144191943352213,correcto,False,False
+logistica,4,proteina,P3,E1,"{""C"": 1}",0.7122592863435685,correcto,False,False
+logistica,4,ausencias,P1,E1,"{""C"": 1}",0.723270857042945,correcto,True,False
+logistica,4,ausencias,P1,E2,"{""C"": 1}",0.7071379953482885,correcto,False,False
+logistica,4,ausencias,P1,E3,"{""C"": 1}",0.7572322316462237,correcto,False,True
+logistica,4,hiperparametros,P1,E3,"{""C"": 1}",0.7572322316462237,correcto,True,False
+logistica,4,hiperparametros,P1,E3,"{""C"": 0.1}",0.7587437814190686,correcto,False,True
+logistica,4,hiperparametros,P1,E3,"{""C"": 10}",0.7436101151494485,correcto,False,False
+cart,4,proteina,P1,E1,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.6308701950657544,correcto,False,False
+cart,4,proteina,P2,E1,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.5993832360119518,correcto,False,False
+cart,4,proteina,P3,E1,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.6414016375326973,correcto,False,True
+cart,4,ausencias,P3,E1,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.6414016375326973,correcto,True,False
+cart,4,ausencias,P3,E2,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.6525348348695936,correcto,False,True
+cart,4,ausencias,P3,E3,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.640596430684525,correcto,False,False
+cart,4,hiperparametros,P3,E2,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.6525348348695936,correcto,True,False
+cart,4,hiperparametros,P3,E2,"{""max_depth"": 3, ""min_samples_leaf"": 2}",0.6701668948513522,correcto,False,False
+cart,4,hiperparametros,P3,E2,"{""max_depth"": 3, ""min_samples_leaf"": 5}",0.6720476102012345,correcto,False,False
+cart,4,hiperparametros,P3,E2,"{""max_depth"": 5, ""min_samples_leaf"": 2}",0.6795491510704533,correcto,False,True
+cart,4,hiperparametros,P3,E2,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.6430968204086539,correcto,False,False
+cart,4,hiperparametros,P3,E2,"{""max_depth"": null, ""min_samples_leaf"": 5}",0.6356742539654291,correcto,False,False
+random_forest,4,proteina,P1,E1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7534818106066368,correcto,False,True
+random_forest,4,proteina,P2,E1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7404026762766652,correcto,False,False
+random_forest,4,proteina,P3,E1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7532989803686831,correcto,False,False
+random_forest,4,ausencias,P1,E1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7534818106066368,correcto,True,False
+random_forest,4,ausencias,P1,E2,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7478783098766613,correcto,False,False
+random_forest,4,ausencias,P1,E3,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7539959267974311,correcto,False,True
+random_forest,4,hiperparametros,P1,E3,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7539959267974311,correcto,True,True
+random_forest,4,hiperparametros,P1,E3,"{""max_depth"": 4, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7496800061969298,correcto,False,False
+random_forest,4,hiperparametros,P1,E3,"{""max_depth"": 4, ""max_features"": 0.5, ""min_samples_leaf"": 2}",0.7395313668638073,correcto,False,False
+random_forest,4,hiperparametros,P1,E3,"{""max_depth"": 4, ""max_features"": ""sqrt"", ""min_samples_leaf"": 5}",0.7473250837451548,correcto,False,False
+random_forest,4,hiperparametros,P1,E3,"{""max_depth"": 4, ""max_features"": 0.5, ""min_samples_leaf"": 5}",0.7348001865620741,correcto,False,False
+random_forest,4,hiperparametros,P1,E3,"{""max_depth"": null, ""max_features"": 0.5, ""min_samples_leaf"": 2}",0.7374450102413629,correcto,False,False
+random_forest,4,hiperparametros,P1,E3,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 5}",0.750172117935242,correcto,False,False
+random_forest,4,hiperparametros,P1,E3,"{""max_depth"": null, ""max_features"": 0.5, ""min_samples_leaf"": 5}",0.7365921518592685,correcto,False,False
+logistica,5,proteina,P1,E1,"{""C"": 1}",0.7519731797633583,correcto,False,False
+logistica,5,proteina,P2,E1,"{""C"": 1}",0.7547235667771383,correcto,False,True
+logistica,5,proteina,P3,E1,"{""C"": 1}",0.7539017454382039,correcto,False,False
+logistica,5,ausencias,P2,E1,"{""C"": 1}",0.7547235667771383,correcto,True,False
+logistica,5,ausencias,P2,E2,"{""C"": 1}",0.7628593201881891,correcto,False,True
+logistica,5,ausencias,P2,E3,"{""C"": 1}",0.7334101228632478,correcto,False,False
+logistica,5,hiperparametros,P2,E2,"{""C"": 1}",0.7628593201881891,correcto,True,False
+logistica,5,hiperparametros,P2,E2,"{""C"": 0.1}",0.7645460855282283,correcto,False,True
+logistica,5,hiperparametros,P2,E2,"{""C"": 10}",0.7321801806548831,correcto,False,False
+cart,5,proteina,P1,E1,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.6291008659963273,correcto,False,False
+cart,5,proteina,P2,E1,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.6309805174295503,correcto,False,False
+cart,5,proteina,P3,E1,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.6322245524812489,correcto,False,True
+cart,5,ausencias,P3,E1,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.6322245524812489,correcto,True,False
+cart,5,ausencias,P3,E2,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.6134197028170242,correcto,False,False
+cart,5,ausencias,P3,E3,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.6469673245900924,correcto,False,True
+cart,5,hiperparametros,P3,E3,"{""max_depth"": 5, ""min_samples_leaf"": 5}",0.6469673245900924,correcto,True,False
+cart,5,hiperparametros,P3,E3,"{""max_depth"": 3, ""min_samples_leaf"": 2}",0.6595580706908831,correcto,False,False
+cart,5,hiperparametros,P3,E3,"{""max_depth"": 3, ""min_samples_leaf"": 5}",0.6562543834307227,correcto,False,False
+cart,5,hiperparametros,P3,E3,"{""max_depth"": 5, ""min_samples_leaf"": 2}",0.6786152325958873,correcto,False,True
+cart,5,hiperparametros,P3,E3,"{""max_depth"": null, ""min_samples_leaf"": 2}",0.6229088650684633,correcto,False,False
+cart,5,hiperparametros,P3,E3,"{""max_depth"": null, ""min_samples_leaf"": 5}",0.6176444215506717,correcto,False,False
+random_forest,5,proteina,P1,E1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7236474428624726,correcto,False,False
+random_forest,5,proteina,P2,E1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7285455746579258,correcto,False,True
+random_forest,5,proteina,P3,E1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7250733524357037,correcto,False,False
+random_forest,5,ausencias,P2,E1,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7285455746579258,correcto,True,False
+random_forest,5,ausencias,P2,E2,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7345529566883734,correcto,False,True
+random_forest,5,ausencias,P2,E3,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7169589862298196,correcto,False,False
+random_forest,5,hiperparametros,P2,E2,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7345529566883734,correcto,True,False
+random_forest,5,hiperparametros,P2,E2,"{""max_depth"": 4, ""max_features"": ""sqrt"", ""min_samples_leaf"": 2}",0.7471111147450432,correcto,False,False
+random_forest,5,hiperparametros,P2,E2,"{""max_depth"": 4, ""max_features"": 0.5, ""min_samples_leaf"": 2}",0.7186589624275636,correcto,False,False
+random_forest,5,hiperparametros,P2,E2,"{""max_depth"": 4, ""max_features"": ""sqrt"", ""min_samples_leaf"": 5}",0.7485179613155802,correcto,False,True
+random_forest,5,hiperparametros,P2,E2,"{""max_depth"": 4, ""max_features"": 0.5, ""min_samples_leaf"": 5}",0.7145715003415897,correcto,False,False
+random_forest,5,hiperparametros,P2,E2,"{""max_depth"": null, ""max_features"": 0.5, ""min_samples_leaf"": 2}",0.7041328408143884,correcto,False,False
+random_forest,5,hiperparametros,P2,E2,"{""max_depth"": null, ""max_features"": ""sqrt"", ""min_samples_leaf"": 5}",0.7427480189012927,correcto,False,False
+random_forest,5,hiperparametros,P2,E2,"{""max_depth"": null, ""max_features"": 0.5, ""min_samples_leaf"": 5}",0.7128111630157762,correcto,False,False

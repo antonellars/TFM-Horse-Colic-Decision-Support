@@ -1,0 +1,21 @@
+{
+  "modelo": "logistica",
+  "externa": 1,
+  "estado": "completo",
+  "proteina": "P2",
+  "estrategia": "E1",
+  "parametros": {
+    "C": 0.1
+  },
+  "umbral": 0.589798448600465,
+  "especificidad_interna": 0.6022727272727273,
+  "sensibilidad_interna": 0.7466666666666667,
+  "ajustes_busqueda": 21,
+  "reajustes_externos": 1,
+  "ajustes_adicionales_umbral": 0,
+  "segundos_externo": 0.012563800000179981,
+  "avisos_externos": [],
+  "pipeline": "models/sensibilidad_pec3/B/logistica_externa_1.joblib",
+  "segundos": 0.4171607999999196,
+  "pico_residente_mib": 145.46875
+}
